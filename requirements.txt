@@ -17,7 +17,7 @@ numpy==2.0.2
 packaging==25.0
 pandas==2.3.3
 pillow==11.3.0
-plotly==6.5.0
+plotly
 protobuf==6.33.1
 pyarrow==21.0.0
 pydeck==0.9.1
